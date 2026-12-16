@@ -29,7 +29,7 @@
 
 ### 대화
 
-<img src="screenshots/chat.png" width="49%" alt="대화 화면"> <img src="screenshots/thread.png" width="49%" alt="댓글 화면">
+<img src="screenshots/chat.png" width="49%" align="top" alt="대화 화면"> <img src="screenshots/thread.png" width="49%" align="top" alt="댓글 화면">
 
 - 그룹 방과 1:1 대화. 메시지마다 **읽은 사람 수**(✓9)가 보이고, 마우스를 올리면 누가 읽었는지 나옵니다.
 - **@이름** 멘션, 이모지 **반응**, 글마다 **댓글**(스레드), 상용구(자주 쓰는 문장), 움직이는 스티커.
@@ -39,7 +39,7 @@
 
 ### 공지 타임라인 · 검색
 
-<img src="screenshots/timeline.png" width="49%" alt="공지 타임라인"> <img src="screenshots/search.png" width="49%" alt="검색">
+<img src="screenshots/timeline.png" width="49%" align="top" alt="공지 타임라인"> <img src="screenshots/search.png" width="49%" align="top" alt="검색">
 
 - 방을 **타임라인**으로 만들면 공지·사진을 게시글로 올리고 댓글·좋아요를 받습니다. 대화에 묻히지 않습니다.
 - **검색**(`Ctrl+F`)으로 내가 참가한 모든 방의 글을 찾습니다. 결과를 누르면 그 글로 바로 갑니다.
@@ -51,8 +51,8 @@
 
 ### 스킨
 
-<img src="screenshots/skin-classic.png" width="49%" alt="클래식"> <img src="screenshots/skin-white.png" width="49%" alt="화이트">
-<img src="screenshots/skin-dark.png" width="49%" alt="다크"> <img src="screenshots/skin-paper.png" width="49%" alt="종이">
+<img src="screenshots/skin-classic.png" width="49%" align="top" alt="클래식"> <img src="screenshots/skin-white.png" width="49%" align="top" alt="화이트">
+<img src="screenshots/skin-dark.png" width="49%" align="top" alt="다크"> <img src="screenshots/skin-paper.png" width="49%" align="top" alt="종이">
 
 클래식·화이트·다크·종이 4가지 스킨과 사이드바 색을 사람마다 고릅니다. 고른 화면은 어느 PC에서 로그인해도 따라옵니다. 글씨 크기도 바꿀 수 있습니다.
 
@@ -63,7 +63,7 @@
 
 ### 관리자
 
-<img src="screenshots/admin-users.png" width="49%" alt="사용자 관리"> <img src="screenshots/admin-backup.png" width="49%" alt="백업">
+<img src="screenshots/admin-users.png" width="49%" align="top" alt="사용자 관리"> <img src="screenshots/admin-backup.png" width="49%" align="top" alt="백업">
 
 - **계정은 관리자만 만듭니다.** 새 계정은 첫 로그인 때 비밀번호를 바꿉니다. 사용 중지·비밀번호 초기화를 하면 그 사람의 모든 기기에서 바로 로그아웃됩니다.
 - **1:1 대화는 기본으로 막혀 있고**, 관리자가 허용한 계정만 1:1을 시작합니다. 관리자는 모든 1:1을 열어 볼 수 있습니다.
